@@ -1,0 +1,44 @@
+# --- Terraform local dirs/files ---
+**/.terraform/*
+
+# State files (never commit)
+*.tfstate
+*.tfstate.*
+
+# Lock info created during apply/plan
+.terraform.tfstate.lock.info
+
+# Crash logs
+crash.log
+crash.*.log
+
+# Local variable files (often contain secrets)
+*.tfvars
+*.tfvars.json
+
+# Local override files
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+
+# Plan outputs
+*.tfplan
+
+# CLI config (may contain creds/paths)
+.terraformrc
+terraform.rc
+
+# Optional: plugin cache & local terraform dir
+.terraform.d/
+.terraform.d/plugin-cache/
+
+# Editors/OS noise
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Keys (if you ever generate locally)
+*.pem
+*.key
