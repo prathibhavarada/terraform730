@@ -28,6 +28,9 @@ override.tf.json
 # CLI config (may contain creds/paths)
 .terraformrc
 terraform.rc
+# terraform lock
+
+
 
 # Optional: plugin cache & local terraform dir
 .terraform.d/
